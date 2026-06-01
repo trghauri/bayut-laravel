@@ -1,5 +1,5 @@
 {
-    "name": "your-vendor/bayut",
+    "name": "trghauri/bayut",
     "description": "Laravel Bayut Profolio SDK (retries, logging, rate-limit)",
     "type": "library",
     "license": "MIT",
